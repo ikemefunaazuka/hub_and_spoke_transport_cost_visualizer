@@ -6,7 +6,7 @@ The app is a static front end. Every cost, time, and CO2 figure is a sourced pla
 
 | | |
 |---|---|
-| Student | Precious Ikemefuna Azuka (`x5641749`) | Project_Work_Precious_Ikemefuna_Azuka_x5641749
+| Student | Precious Ikemefuna Azuka (`x5641749`) |
 | Course | TUTA3076 Independent Laboratory Project Work or Literature Work in Industrial Management, 2026–2027 |
 | Deadline | 31 December 2026 |
 | Status | Milestones 0–6 complete in this repository. Milestone 7 is the report and submission zip. |
