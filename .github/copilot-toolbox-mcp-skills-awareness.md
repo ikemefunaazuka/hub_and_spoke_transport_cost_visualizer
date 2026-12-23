@@ -1,6 +1,6 @@
 # GitHub Copilot Toolbox — MCP & Skills awareness
 
-_Generated: 2026-12-02T10:50:24.770Z_
+_Generated: 2026-12-23T12:14:10.689Z_
 
 ## How to use this report
 
@@ -15,9 +15,11 @@ _Generated: 2026-12-02T10:50:24.770Z_
 
 Workspace `mcp.json` _(folder: Hub_and_Spoke_Transport_Cost_Visualizer)_
 
-- **c:\Projects\WebDevelopment\Hub_and_Spoke_Transport_Cost_Visualizer\.vscode\mcp.json** — _File missing_
+- **c:\Projects\WebDevelopment\Hub_and_Spoke_Transport_Cost_Visualizer\.vscode\mcp.json** — _File exists — servers defined_
 
-_No active workspace servers in mcp.json._
+| Server id | Kind | Detail |
+|-----------|------|--------|
+| vexp | stdio | node c:\Users\HP PAVILION\.vscode\extensions\vexp.vexp-vscode-2.0.17-win32-x64\dist\mcp-server.cjs |
 
 ## MCP — user profile
 

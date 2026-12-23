@@ -1,6 +1,5 @@
 /**
  * Default cost assumptions. Every value has a register row (A-07 to A-16, A-23).
- * Do not edit a number here without updating docs/MILESTONES.md Section 5.
  */
 import type { Co2Factors, CostAssumptions } from '../types'
 
