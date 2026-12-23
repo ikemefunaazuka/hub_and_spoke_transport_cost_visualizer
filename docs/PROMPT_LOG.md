@@ -1,6 +1,6 @@
 # Prompt log
 
-Student: Precious Ikemefuna Azuka (x5641749). Course: TUTA3076, Option 3 (AI supported tool building).
+Student: Precious Ikemefuna Azuka. Course: TUTA3076, Option 3 (AI supported tool building).
 
 This is how I used AI to build the Hub and Spoke Transport Cost Visualizer, in the order the work was done. The prompts are summaries in my own words, not copies of the chat. For each step I note what I asked for, what I got back, and what I kept or had to send back.
 

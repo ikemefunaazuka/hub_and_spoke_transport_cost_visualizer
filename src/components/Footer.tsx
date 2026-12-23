@@ -7,7 +7,7 @@ export function Footer() {
           Map data © OpenStreetMap contributors.
         </p>
         <p>
-          TUTA3076 Option 3. Precious Ikemefuna Azuka (x5641749). University of Vaasa.
+          TUTA3076 Option 3. Precious Ikemefuna Azuka. University of Vaasa.
         </p>
       </div>
     </footer>

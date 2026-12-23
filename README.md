@@ -6,7 +6,7 @@ The app is a static front end. Every cost, time, and CO2 figure is a sourced pla
 
 | | |
 |---|---|
-| Student | Precious Ikemefuna Azuka (`x5641749`) |
+| Student | Precious Ikemefuna Azuka |
 | Course | TUTA3076 Independent Laboratory Project Work or Literature Work in Industrial Management, 2026–2027 |
 | Status | Completed. |
 
@@ -143,4 +143,4 @@ Checked in a Chromium-family browser at about 375 px and 1280 px. Firefox is a r
 
 ## Licence and authorship
 
-Coursework for TUTA3076, 2026–2027. Student: Precious Ikemefuna Azuka (x5641749). Not licensed for commercial use.
+Coursework for TUTA3076, 2026–2027. Student: Precious Ikemefuna Azuka. Not licensed for commercial use.
